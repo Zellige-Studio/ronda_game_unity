@@ -209,6 +209,11 @@ namespace Zellige.UI
             moveIds.Clear();
             foreach (CardView view in views.Values) Destroy(view.gameObject);
             views.Clear();
+            // Face-down cards of an online opponent are in a hand but not in views.
+            foreach (CardView view in hands[OpponentSeat])
+            {
+                if (view != null) Destroy(view.gameObject);
+            }
             hands[0].Clear();
             hands[1].Clear();
             tableCards.Clear();
@@ -239,8 +244,8 @@ namespace Zellige.UI
                 bool active = s == seat;
                 panels[s].TurnRing.enabled = active;
                 panels[s].TurnRing.transform.localScale = Vector3.one;
-                string role = s == HumanSeat ? "PLAYER" : "COMPUTER";
-                string activeRole = s == HumanSeat ? "YOUR TURN" : "THINKING...";
+                string role = s == HumanSeat ? "PLAYER" : opponentRole;
+                string activeRole = s == HumanSeat ? "YOUR TURN" : opponentActiveRole;
                 panels[s].Role.text = active ? activeRole : role;
                 panels[s].Role.color = active ? Palette.Orange : Palette.Silver;
             }
@@ -324,7 +329,7 @@ namespace Zellige.UI
             SetDeckCount(Deck.Size);
             panels[0].DealerChip.SetActive(e.Dealer == 0);
             panels[1].DealerChip.SetActive(e.Dealer == 1);
-            string dealer = e.Dealer == HumanSeat ? "You deal" : PlayerNames[e.Dealer] + " deals";
+            string dealer = e.Dealer == HumanSeat ? "You deal" : NameOf(e.Dealer) + " deals";
             yield return ShowCallout("DECK " + e.DeckRound, dealer + "  ·  first to 41 wins", 1.2f);
         }
 
@@ -415,7 +420,7 @@ namespace Zellige.UI
         {
             scoreLabels[e.Seat].text = e.NewScore.ToString();
             sound.PlayScore();
-            string who = e.Seat == HumanSeat ? "You" : PlayerNames[e.Seat];
+            string who = e.Seat == HumanSeat ? "You" : NameOf(e.Seat);
             string points = who + " +" + e.Points;
             switch (e.Reason)
             {
@@ -448,7 +453,7 @@ namespace Zellige.UI
             foreach (Announcement a in e.Announcements)
             {
                 anyTringla |= a.IsTringla;
-                string who = a.Seat == HumanSeat ? "You" : PlayerNames[a.Seat];
+                string who = a.Seat == HumanSeat ? "You" : NameOf(a.Seat);
                 parts.Add(who + ": " + (a.IsTringla ? "Tringla" : "Ronda") + " of " + a.Rank + "s");
             }
             string detail = string.Join("   ·   ", parts);
@@ -461,7 +466,7 @@ namespace Zellige.UI
             SetActiveSeat(-1);
             if (e.Leftover.Count > 0 && e.LeftoverTo >= 0)
             {
-                string who = e.LeftoverTo == HumanSeat ? "You take" : PlayerNames[e.LeftoverTo] + " takes";
+                string who = e.LeftoverTo == HumanSeat ? "You take" : NameOf(e.LeftoverTo) + " takes";
                 StartCoroutine(ShowCallout("END OF DECK", who + " the cards left on the table (last capture)", 1.6f));
                 var leftover = new List<CardView>();
                 foreach (Card card in e.Leftover) leftover.Add(views[card]);
@@ -472,7 +477,7 @@ namespace Zellige.UI
             panels[1].CapturedCount = e.PileCounts[1];
             RefreshCaptured();
             yield return ShowCallout("DECK FINISHED", "You captured " + e.PileCounts[0] + " cards  ·  "
-                                     + PlayerNames[OpponentSeat] + " captured " + e.PileCounts[1], 1.9f);
+                                     + NameOf(OpponentSeat) + " captured " + e.PileCounts[1], 1.9f);
         }
 
         public IEnumerator PlayMatchEnded(MatchEndedEvent e)
@@ -495,7 +500,7 @@ namespace Zellige.UI
 
             resultTitle.text = won ? "VICTORY" : "DEFEAT";
             resultTitle.color = won ? Palette.Gold : Palette.Silver;
-            resultScore.text = "You " + e.Scores[0] + "   –   " + e.Scores[1] + " " + PlayerNames[OpponentSeat];
+            resultScore.text = "You " + e.Scores[0] + "   –   " + e.Scores[1] + " " + NameOf(OpponentSeat);
             cardLayer.gameObject.SetActive(false); // the dialog is slightly translucent
             resultOverlay.transform.SetAsLastSibling();
             resultOverlay.SetActive(true);

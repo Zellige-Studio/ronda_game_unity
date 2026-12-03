@@ -1,0 +1,12 @@
+{
+  "type": "match_finished",
+  "payload": {
+    "reason": "abandoned",
+    "winnerSeat": -1,
+    "scores": [
+      1,
+      2
+    ],
+    "finalEventSeq": 34
+  }
+}

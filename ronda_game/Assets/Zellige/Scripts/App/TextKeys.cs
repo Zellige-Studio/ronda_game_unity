@@ -59,6 +59,32 @@ namespace Zellige.App
         public const string LeaveCancel = "leave.cancel";
         public const string LeaveConfirm = "leave.confirm";
         public const string ResultLobby = "result.lobby";
+
+        // Online 1 vs 1: lobby panel
+        public const string OnlineTitle = "online.title";
+        public const string OnlineConnecting = "online.status.connecting";
+        public const string OnlineWaiting = "online.status.waiting";
+        public const string OnlineOpponentFound = "online.status.opponent_found";
+        public const string OnlineWaitingOpponentReady = "online.status.waiting_opponent_ready";
+        public const string OnlineStarting = "online.status.starting";
+        public const string OnlineRosterChanged = "online.status.roster_changed";
+        public const string OnlineEmptySeat = "online.seat.empty";
+        public const string OnlineYou = "online.seat.you";
+        public const string OnlineSeatReady = "online.seat.ready";
+        public const string OnlineSeatNotReady = "online.seat.not_ready";
+        public const string OnlineButtonReady = "online.button.ready";
+        public const string OnlineButtonNotReady = "online.button.not_ready";
+        public const string OnlineButtonCancel = "online.button.cancel";
+        public const string OnlineButtonLeave = "online.button.leave";
+        public const string OnlineButtonRetry = "online.button.retry";
+
+        // Online 1 vs 1: how a session ended, and errors (see ErrorMap)
+        public const string OnlineEndMatchmakingTimeout = "online.end.matchmaking_timeout";
+        public const string OnlineEndReadyTimeout = "online.end.ready_timeout";
+        public const string OnlineEndServerClosed = "online.end.server_closed";
+        public const string OnlineEndShutdown = "online.end.shutdown";
+        public const string OnlineEndProtocol = "online.end.protocol";
+        public const string OnlineEndConnectionLost = "online.end.connection_lost";
     }
 
     /// <summary>English, the initial release language (D8).</summary>
@@ -103,6 +129,40 @@ namespace Zellige.App
             { TextKeys.LeaveCancel, "CANCEL" },
             { TextKeys.LeaveConfirm, "LEAVE" },
             { TextKeys.ResultLobby, "LOBBY" },
+
+            { TextKeys.OnlineTitle, "1 vs 1 Online" },
+            { TextKeys.OnlineConnecting, "Connecting..." },
+            { TextKeys.OnlineWaiting, "Waiting for an opponent..." },
+            { TextKeys.OnlineOpponentFound, "Opponent found. Press Ready." },
+            { TextKeys.OnlineWaitingOpponentReady, "Waiting for your opponent to be ready..." },
+            { TextKeys.OnlineStarting, "Starting the match..." },
+            { TextKeys.OnlineRosterChanged, "The players changed. Press Ready again." },
+            { TextKeys.OnlineEmptySeat, "Waiting..." },
+            { TextKeys.OnlineYou, "(you)" },
+            { TextKeys.OnlineSeatReady, "READY" },
+            { TextKeys.OnlineSeatNotReady, "NOT READY" },
+            { TextKeys.OnlineButtonReady, "READY" },
+            { TextKeys.OnlineButtonNotReady, "NOT READY" },
+            { TextKeys.OnlineButtonCancel, "CANCEL" },
+            { TextKeys.OnlineButtonLeave, "LEAVE" },
+            { TextKeys.OnlineButtonRetry, "FIND MATCH" },
+
+            { TextKeys.OnlineEndMatchmakingTimeout, "No opponent found." },
+            { TextKeys.OnlineEndReadyTimeout, "You were removed: Ready was not pressed in time." },
+            { TextKeys.OnlineEndServerClosed, "The match ended." },
+            { TextKeys.OnlineEndShutdown, "The server is restarting. Try again shortly." },
+            { TextKeys.OnlineEndProtocol, "The server rejected this client. Please update the app." },
+            { TextKeys.OnlineEndConnectionLost, "Connection lost." },
+
+            { "online.error.auth", "Could not sign in. Please try again." },
+            { "online.error.update", "Please update the app to play online." },
+            { "online.error.already_in_match", "You are still in a previous match. Try again in a few minutes." },
+            { "online.error.draining", "The server is restarting. Try again shortly." },
+            { "online.error.rate_limited", "Too many attempts. Please wait and try again." },
+            { "online.error.room_gone", "That room is no longer available." },
+            { "online.error.busy", "The server is busy. Try again later." },
+            { "online.error.network", "No connection to the server. Check your internet." },
+            { "online.error.generic", "Something went wrong. Please try again." },
         };
     }
 

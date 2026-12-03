@@ -1,0 +1,9 @@
+{
+  "type": "turn_options",
+  "payload": {
+    "eventSeq": 5,
+    "legalCardIds": [],
+    "announceableRanks": [],
+    "capturePreviews": {}
+  }
+}

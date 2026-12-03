@@ -1,0 +1,20 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 4,
+    "toSeq": 5,
+    "events": [
+      {
+        "type": "cardPlayed",
+        "seat": 1,
+        "card": 6,
+        "captured": [],
+        "isCapture": false
+      },
+      {
+        "type": "turnStarted",
+        "seat": 0
+      }
+    ]
+  }
+}

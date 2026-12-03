@@ -1,0 +1,59 @@
+{
+  "type": "match_snapshot",
+  "payload": {
+    "eventSeq": 425,
+    "yourLastSeq": 99,
+    "phase": "Finished",
+    "yourSeat": 1,
+    "dealer": 0,
+    "currentPlayer": 0,
+    "deckRound": 5,
+    "dealNumber": 2,
+    "scores": [
+      41,
+      23
+    ],
+    "pileCounts": [
+      5,
+      4
+    ],
+    "stockCount": 24,
+    "table": [
+      29,
+      38,
+      27
+    ],
+    "yourHand": [
+      9,
+      37
+    ],
+    "handCounts": [
+      2,
+      2
+    ],
+    "announceWindowOpen": false,
+    "yourSealedAnnouncements": [],
+    "seats": [
+      {
+        "displayName": "BotA",
+        "connected": true
+      },
+      {
+        "displayName": "UnitySpike",
+        "connected": true
+      }
+    ],
+    "legalCardIds": [],
+    "announceableRanks": [],
+    "capturePreviews": {},
+    "result": {
+      "reason": "normal",
+      "winnerSeat": 0,
+      "scores": [
+        41,
+        23
+      ],
+      "finalEventSeq": 425
+    }
+  }
+}

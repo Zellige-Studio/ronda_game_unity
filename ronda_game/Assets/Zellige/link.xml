@@ -1,0 +1,6 @@
+<!-- Keeps what the online mode reaches only through reflection (Schema classes, the SDK's serializers) from IL2CPP stripping. -->
+<linker>
+  <assembly fullname="ColyseusSDK" preserve="all"/>
+  <assembly fullname="colyseus.nativewebsocket" preserve="all"/>
+  <assembly fullname="Zellige.Online" preserve="all"/>
+</linker>

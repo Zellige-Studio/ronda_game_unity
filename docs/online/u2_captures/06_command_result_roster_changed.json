@@ -1,0 +1,25 @@
+{
+  "type": "command_result",
+  "payload": {
+    "seq": 1,
+    "ok": false,
+    "code": "ROSTER_CHANGED",
+    "roster": {
+      "rosterVersion": 6,
+      "seats": [
+        {
+          "seat": 0,
+          "displayName": "UnitySpike",
+          "connected": true,
+          "ready": false
+        },
+        {
+          "seat": 1,
+          "displayName": "BotB",
+          "connected": true,
+          "ready": false
+        }
+      ]
+    }
+  }
+}

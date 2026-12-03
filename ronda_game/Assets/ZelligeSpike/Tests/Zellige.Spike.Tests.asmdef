@@ -1,0 +1,11 @@
+{
+    "name": "Zellige.Spike.Tests",
+    "rootNamespace": "Zellige.Spike.Tests",
+    "references": ["Zellige.Spike", "ColyseusSDK", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

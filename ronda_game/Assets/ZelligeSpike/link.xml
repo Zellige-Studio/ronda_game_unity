@@ -1,0 +1,10 @@
+<!--
+  U-2 spike (U2-D7): keeps everything the Colyseus SDK and the spike reach only through reflection
+  (Schema constructors and fields, msgpack/JSON serializers, message DTOs) from IL2CPP managed stripping.
+  Promoted to Assets/link.xml in U-1. Whether it is actually required is measured in S11.
+-->
+<linker>
+  <assembly fullname="ColyseusSDK" preserve="all"/>
+  <assembly fullname="colyseus.nativewebsocket" preserve="all"/>
+  <assembly fullname="Zellige.Spike" preserve="all"/>
+</linker>

@@ -18,3 +18,9 @@
 
 # Python caches from the art generators
 __pycache__/
+
+# U-2 spike bot (tools/u2-spike-bot): dependencies and the cached dev guest token
+tools/u2-spike-bot/node_modules/
+tools/u2-spike-bot/.state/
+
+ronda_game/ios_release/

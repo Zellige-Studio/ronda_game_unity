@@ -1,0 +1,33 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 1,
+    "toSeq": 3,
+    "events": [
+      {
+        "type": "deckStarted",
+        "deckRound": 1,
+        "dealer": 0
+      },
+      {
+        "type": "dealStarted",
+        "dealNumber": 1,
+        "yourHand": [
+          6,
+          0,
+          1,
+          22
+        ],
+        "handCounts": [
+          4,
+          4
+        ],
+        "stockRemaining": 32
+      },
+      {
+        "type": "turnStarted",
+        "seat": 1
+      }
+    ]
+  }
+}

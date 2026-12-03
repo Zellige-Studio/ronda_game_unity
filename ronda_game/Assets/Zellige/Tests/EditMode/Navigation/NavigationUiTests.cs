@@ -74,22 +74,33 @@ namespace Zellige.Tests.Navigation
         }
 
         [Test]
-        public void OnlyMeVsComputer_CanBePressed_TheOnlineCardsAreLockedComingSoon()
+        public void MeVsComputerAnd1v1_CanBePressed_2v2IsLockedComingSoon()
         {
             LobbyScreen lobby = BuildLobby();
 
-            Assert.IsTrue(lobby.ModeCards[0].Button.interactable);
-            Assert.AreEqual("PLAY", Label(lobby.ModeCards[0].Button));
-            for (int i = 1; i < 3; i++)
+            for (int i = 0; i < 2; i++)
             {
-                Assert.IsFalse(lobby.ModeCards[i].Button.interactable, lobby.ModeCards[i].Mode + " must be locked");
-                Assert.AreEqual("Coming Soon", Label(lobby.ModeCards[i].Button));
-                Assert.AreEqual(0, lobby.ModeCards[i].Button.onClick.GetPersistentEventCount(), "no action is wired to a locked card");
+                Assert.IsTrue(lobby.ModeCards[i].Button.interactable, lobby.ModeCards[i].Mode + " is playable");
+                Assert.AreEqual("PLAY", Label(lobby.ModeCards[i].Button));
             }
+            Assert.IsFalse(lobby.ModeCards[2].Button.interactable, "2 vs 2 must be locked");
+            Assert.AreEqual("Coming Soon", Label(lobby.ModeCards[2].Button));
+            Assert.AreEqual(0, lobby.ModeCards[2].Button.onClick.GetPersistentEventCount(), "no action is wired to a locked card");
+            Assert.IsNotNull(lobby.OnlinePanel);
+            Assert.IsFalse(lobby.OnlinePanel.IsOpen, "nothing online happens until the player asks");
         }
 
         [Test]
-        public void LockedModes_CannotStartAMatch_OrCreateAnything()
+        public void AddingTheOnlineModeTwice_ChangesNothing()
+        {
+            LobbyScreen lobby = BuildLobby();
+
+            Assert.IsFalse(lobby.AddOnlineElements());
+            Assert.AreEqual(1, built.GetComponentsInChildren<OnlineLobbyPanel>(true).Length);
+        }
+
+        [Test]
+        public void OnlineModes_CannotStartALocalMatch_OrCreateAnything()
         {
             LobbyScreen lobby = BuildLobby();
 

@@ -1,0 +1,11 @@
+{
+  "type": "command_result",
+  "payload": {
+    "seq": 16,
+    "ok": true,
+    "sealed": {
+      "rank": 4,
+      "kind": "ronda"
+    }
+  }
+}

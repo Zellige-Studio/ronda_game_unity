@@ -35,22 +35,28 @@ namespace Zellige.Lobby
         [SerializeField] private ModeCard[] modeCards;
         [SerializeField] private QuitDialog quitDialog;
         [SerializeField] private BackButtonRouter backRouter;
+        [SerializeField] private OnlineLobbyPanel onlinePanel;
 
         public IReadOnlyList<ModeCard> ModeCards => modeCards;
         public QuitDialog QuitDialog => quitDialog;
         public BackButtonRouter BackRouter => backRouter;
+        public OnlineLobbyPanel OnlinePanel => onlinePanel;
 
         private void Awake()
         {
             // A pause can never leak in from the match (dialogs restore it, but the Lobby must always run).
             Time.timeScale = 1f;
+            // Coming back from an online match: that session is over.
+            Zellige.Online.OnlineService.EndSession();
 
             foreach (ModeCard card in modeCards)
             {
                 MatchMode mode = card.Mode;
                 bool playable = MatchModes.IsPlayable(mode);
-                card.Button.interactable = playable;
+                bool online = mode == MatchMode.Online1v1 && onlinePanel != null;
+                card.Button.interactable = playable || online;
                 if (playable) card.Button.onClick.AddListener(() => RequestMode(mode));
+                if (online) card.Button.onClick.AddListener(() => OpenOnline());
             }
             backRouter.SetHandler(this);
         }
@@ -65,8 +71,70 @@ namespace Zellige.Lobby
             return SceneNavigator.StartMatch(mode);
         }
 
-        /// <summary>Android Back on Home: opens "Quit Zellige?", or cancels it when it is open.</summary>
-        public void HandleBack() => quitDialog.HandleBack();
+        /// <summary>1 vs 1: opens the online panel and starts matchmaking.</summary>
+        public bool OpenOnline()
+        {
+            if (quitDialog.IsOpen || onlinePanel == null || onlinePanel.IsOpen) return false;
+            onlinePanel.Open();
+            return true;
+        }
+
+        /// <summary>
+        /// Android Back on Home: cancels the online panel when it is open, otherwise opens
+        /// "Quit Zellige?" (or cancels it).
+        /// </summary>
+        public void HandleBack()
+        {
+            if (onlinePanel != null && onlinePanel.IsOpen && !quitDialog.IsOpen)
+            {
+                onlinePanel.Close();
+                return;
+            }
+            quitDialog.HandleBack();
+        }
+
+        /// <summary>
+        /// Adds the online panel and unlocks the 1 vs 1 card, changing nothing else, so a Lobby saved
+        /// before online play can be upgraded without rebuilding it. Returns true if anything changed.
+        /// </summary>
+        public bool AddOnlineElements()
+        {
+            if (onlinePanel != null) return false;
+            onlinePanel = OnlineLobbyPanel.Build(transform);
+            foreach (ModeCard card in modeCards)
+            {
+                if (card.Mode != MatchMode.Online1v1) continue;
+                UnlockCard(card);
+            }
+            return true;
+        }
+
+        private static void UnlockCard(ModeCard card)
+        {
+            Transform panel = card.Button.transform.parent;
+            panel.GetComponent<Image>().color = Color.white;
+            panel.Find("Mode Name").GetComponent<TextMeshProUGUI>().color = Palette.Gold;
+            foreach (Transform child in panel)
+            {
+                if (child.name != "Seat" && child.name != "Seat Frame") continue;
+                foreach (Image image in child.GetComponentsInChildren<Image>(true))
+                {
+                    if (image.sprite != null) image.color = Color.white;
+                }
+            }
+            TextMeshProUGUI versus = panel.Find("Versus").GetComponent<TextMeshProUGUI>();
+            versus.color = Palette.Orange;
+
+            var buttonImage = card.Button.GetComponent<Image>();
+            Sprite primary = SpriteLibrary.Get("UI/ui_btn_primary");
+            buttonImage.sprite = primary;
+            buttonImage.color = primary != null ? Color.white : Palette.Gold;
+            card.Button.name = "Play Button";
+            card.Button.interactable = true;
+            card.ButtonLabel.color = Palette.Ink;
+            card.ButtonLabel.fontSize = card.Button.GetComponent<RectTransform>().sizeDelta.y * 0.36f;
+            LocalizedText.Attach(card.ButtonLabel, TextKeys.ModePlay);
+        }
 
         // ---------- Building (used by the editor command; also usable at runtime) ----------
 
@@ -103,6 +171,7 @@ namespace Zellige.Lobby
                 BuildModeCard(root, MatchMode.Online2v2, new Vector2(CardSpacing, CardsY), TextKeys.ModeOnline2v2Detail, circle)
             };
 
+            screen.AddOnlineElements();
             screen.quitDialog = QuitDialog.Build(root);
             screen.backRouter = canvasObject.AddComponent<BackButtonRouter>();
 

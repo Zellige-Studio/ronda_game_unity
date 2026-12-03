@@ -1,0 +1,58 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 489,
+    "toSeq": 493,
+    "events": [
+      {
+        "type": "cardPlayed",
+        "seat": 1,
+        "card": 13,
+        "captured": [],
+        "isCapture": false
+      },
+      {
+        "type": "deckTallied",
+        "leftover": [
+          29,
+          38,
+          21,
+          25,
+          27,
+          13
+        ],
+        "leftoverTo": 0,
+        "lastCapturer": 0,
+        "pileCounts": [
+          28,
+          12
+        ],
+        "dealer": 1
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 5,
+        "requested": 5,
+        "reason": "DealerPenalty",
+        "newScore": 36
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 8,
+        "requested": 8,
+        "reason": "CardsOverThreshold",
+        "newScore": 44
+      },
+      {
+        "type": "matchEnded",
+        "winner": 0,
+        "scores": [
+          44,
+          28
+        ]
+      }
+    ]
+  }
+}

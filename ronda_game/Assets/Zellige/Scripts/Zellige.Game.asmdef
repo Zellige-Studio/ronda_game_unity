@@ -1,6 +1,6 @@
 {
     "name": "Zellige.Game",
     "rootNamespace": "Zellige",
-    "references": ["Zellige.Core", "Zellige.AI", "Unity.TextMeshPro", "UnityEngine.UI"],
+    "references": ["Zellige.Core", "Zellige.AI", "Zellige.Online", "Zellige.Online.Protocol", "Unity.TextMeshPro", "UnityEngine.UI"],
     "autoReferenced": true
 }

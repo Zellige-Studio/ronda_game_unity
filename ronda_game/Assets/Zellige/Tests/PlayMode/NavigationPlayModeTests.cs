@@ -108,7 +108,9 @@ namespace Zellige.Tests.PlayMode
             Assert.IsNotNull(lobby);
             Assert.AreEqual(3, lobby.ModeCards.Count);
             Assert.IsTrue(lobby.ModeCards[0].Button.interactable);
-            Assert.IsFalse(lobby.ModeCards[1].Button.interactable);
+            Assert.IsTrue(lobby.ModeCards[1].Button.interactable, "1 vs 1 is available");
+            Assert.IsNotNull(lobby.OnlinePanel, "the saved Lobby has the online panel");
+            Assert.IsFalse(lobby.OnlinePanel.IsOpen);
             Assert.IsFalse(lobby.ModeCards[2].Button.interactable);
             Assert.AreEqual(1, BackButtonRouter.EnabledCount);
             Assert.AreSame(lobby, BackButtonRouter.Current.Handler);
@@ -133,12 +135,11 @@ namespace Zellige.Tests.PlayMode
         }
 
         [UnityTest]
-        public IEnumerator LockedOnlineCards_DoNothing()
+        public IEnumerator LockedCards_AndOnlineModes_StartNoLocalMatch()
         {
             yield return Load(SceneNavigator.LobbyScene);
             LobbyScreen lobby = Lobby();
 
-            lobby.ModeCards[1].Button.onClick.Invoke();
             lobby.ModeCards[2].Button.onClick.Invoke();
             Assert.IsFalse(lobby.RequestMode(MatchMode.Online1v1));
             Assert.IsFalse(lobby.RequestMode(MatchMode.Online2v2));

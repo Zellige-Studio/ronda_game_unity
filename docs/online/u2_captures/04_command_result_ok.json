@@ -1,0 +1,7 @@
+{
+  "type": "command_result",
+  "payload": {
+    "seq": 2,
+    "ok": true
+  }
+}

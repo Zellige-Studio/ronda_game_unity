@@ -1,0 +1,6 @@
+{
+    "name": "Zellige.Online",
+    "rootNamespace": "Zellige.Online",
+    "references": ["Zellige.Online.Protocol", "ColyseusSDK", "colyseus.nativewebsocket"],
+    "autoReferenced": true
+}

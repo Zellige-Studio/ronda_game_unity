@@ -1,0 +1,13 @@
+{
+  "type": "welcome",
+  "payload": {
+    "protocolVersion": 1,
+    "rulesetVersion": 1,
+    "roomId": "vxIHqboh_",
+    "yourSeat": 0,
+    "seatCount": 2,
+    "visibility": "public",
+    "phase": "Waiting",
+    "yourLastSeq": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 6,
+    "toSeq": 9,
+    "events": [
+      {
+        "type": "cardPlayed",
+        "seat": 1,
+        "card": 20,
+        "captured": [],
+        "isCapture": false
+      },
+      {
+        "type": "announcementsResolved",
+        "announcements": [
+          {
+            "seat": 1,
+            "rank": 1,
+            "isTringla": true,
+            "value": 5,
+            "count": 1
+          }
+        ],
+        "winner": 1
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 1,
+        "points": 5,
+        "requested": 5,
+        "reason": "Announcement",
+        "newScore": 5
+      },
+      {
+        "type": "turnStarted",
+        "seat": 0
+      }
+    ]
+  }
+}

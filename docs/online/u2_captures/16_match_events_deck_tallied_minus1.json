@@ -1,0 +1,77 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 98,
+    "toSeq": 105,
+    "events": [
+      {
+        "type": "cardPlayed",
+        "seat": 0,
+        "card": 39,
+        "captured": [
+          9
+        ],
+        "isCapture": true
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 1,
+        "requested": 1,
+        "reason": "Derba",
+        "newScore": 6
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 1,
+        "requested": 1,
+        "reason": "Missa",
+        "newScore": 7
+      },
+      {
+        "type": "deckTallied",
+        "leftover": [],
+        "leftoverTo": -1,
+        "lastCapturer": 0,
+        "pileCounts": [
+          30,
+          10
+        ],
+        "dealer": 0
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 10,
+        "requested": 10,
+        "reason": "CardsOverThreshold",
+        "newScore": 17
+      },
+      {
+        "type": "deckStarted",
+        "deckRound": 2,
+        "dealer": 1
+      },
+      {
+        "type": "dealStarted",
+        "dealNumber": 1,
+        "yourHand": [
+          21,
+          4,
+          31,
+          5
+        ],
+        "handCounts": [
+          4,
+          4
+        ],
+        "stockRemaining": 32
+      },
+      {
+        "type": "turnStarted",
+        "seat": 0
+      }
+    ]
+  }
+}

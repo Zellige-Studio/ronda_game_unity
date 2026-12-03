@@ -1,0 +1,38 @@
+{
+  "type": "match_events",
+  "payload": {
+    "fromSeq": 6,
+    "toSeq": 9,
+    "events": [
+      {
+        "type": "cardPlayed",
+        "seat": 0,
+        "card": 36,
+        "captured": [
+          6
+        ],
+        "isCapture": true
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 1,
+        "requested": 1,
+        "reason": "Derba",
+        "newScore": 1
+      },
+      {
+        "type": "scoreAwarded",
+        "seat": 0,
+        "points": 1,
+        "requested": 1,
+        "reason": "Missa",
+        "newScore": 2
+      },
+      {
+        "type": "turnStarted",
+        "seat": 1
+      }
+    ]
+  }
+}

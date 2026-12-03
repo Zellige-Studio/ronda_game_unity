@@ -1,0 +1,7 @@
+{
+  "type": "presence",
+  "payload": {
+    "seat": 1,
+    "status": "left"
+  }
+}

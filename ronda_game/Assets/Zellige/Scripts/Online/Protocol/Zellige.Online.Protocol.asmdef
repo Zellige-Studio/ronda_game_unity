@@ -1,0 +1,7 @@
+{
+    "name": "Zellige.Online.Protocol",
+    "rootNamespace": "Zellige.Online.Protocol",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

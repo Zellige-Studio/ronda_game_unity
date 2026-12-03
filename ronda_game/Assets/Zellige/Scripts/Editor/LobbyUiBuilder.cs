@@ -30,6 +30,35 @@ namespace Zellige.EditorTools
             Rebuild();
         }
 
+        /// <summary>Adds the 1 vs 1 online panel to the saved Lobby without rebuilding it.</summary>
+        [MenuItem("Zellige/Add Online Mode to Lobby")]
+        public static void AddOnlineMode()
+        {
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+            {
+                Debug.LogError("Zellige: leave Play Mode before changing the Lobby UI.");
+                return;
+            }
+            Scene scene = OpenOrCreateLobbyScene();
+            LobbyScreen screen = Object.FindObjectOfType<LobbyScreen>(true);
+            if (screen == null)
+            {
+                Debug.LogError("Zellige: no Lobby UI in the scene. Run Zellige > Build or Refresh Lobby UI.");
+                return;
+            }
+            if (!screen.AddOnlineElements())
+            {
+                Debug.Log("Zellige: the Lobby already has the online mode.");
+                return;
+            }
+            // The quit dialog must stay above the new panel.
+            screen.OnlinePanel.transform.SetSiblingIndex(screen.QuitDialog.transform.GetSiblingIndex());
+            EditorUtility.SetDirty(screen);
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene);
+            Debug.Log("Zellige: online mode added to " + ScenePath);
+        }
+
         /// <summary>Opens (or creates) Lobby.unity, builds its UI, saves it and updates Build Settings. No dialogs.</summary>
         public static LobbyScreen Rebuild()
         {

@@ -1,0 +1,12 @@
+{
+  "type": "match_finished",
+  "payload": {
+    "reason": "normal",
+    "winnerSeat": 0,
+    "scores": [
+      41,
+      23
+    ],
+    "finalEventSeq": 425
+  }
+}

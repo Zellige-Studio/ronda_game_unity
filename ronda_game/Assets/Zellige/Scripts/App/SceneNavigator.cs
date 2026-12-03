@@ -36,6 +36,14 @@ namespace Zellige.App
             return Load(GameScene);
         }
 
+        /// <summary>Lobby → Game for an online match that the server has started. No local match config is created.</summary>
+        public static bool OpenOnlineMatch()
+        {
+            if (IsLoading) return false;
+            MatchHandoff.Clear();
+            return Load(GameScene);
+        }
+
         /// <summary>Game → Lobby. Any unused match hand-off is dropped first.</summary>
         public static bool OpenLobby()
         {

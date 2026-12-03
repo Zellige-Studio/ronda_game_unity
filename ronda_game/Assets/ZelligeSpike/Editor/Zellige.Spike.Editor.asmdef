@@ -1,0 +1,7 @@
+{
+    "name": "Zellige.Spike.Editor",
+    "rootNamespace": "Zellige.Spike.EditorTools",
+    "references": ["Zellige.Spike", "ColyseusSDK"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

@@ -1,0 +1,17 @@
+{
+  "name": "zellige-u2-spike-bot",
+  "private": true,
+  "version": "0.0.0",
+  "description": "U-2 spike only: an independent second client for the Zellige server (contract 1.1.0). Plays only legal cards sent by the server; contains no Ronda rules.",
+  "type": "module",
+  "engines": {
+    "node": ">= 22.0.0"
+  },
+  "scripts": {
+    "bot": "node bot.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@colyseus/sdk": "0.18.10"
+  }
+}

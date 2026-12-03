@@ -1,0 +1,27 @@
+{
+  "type": "turn_options",
+  "payload": {
+    "eventSeq": 56,
+    "legalCardIds": [
+      28,
+      13,
+      22,
+      23
+    ],
+    "announceableRanks": [
+      4
+    ],
+    "capturePreviews": {
+      "13": [
+        33,
+        14
+      ],
+      "22": [],
+      "23": [
+        33,
+        14
+      ],
+      "28": []
+    }
+  }
+}
