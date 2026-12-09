@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using Zellige.App;
 using Zellige.Core;
 
 namespace Zellige.UI
@@ -29,7 +30,7 @@ namespace Zellige.UI
         public bool IsInHumanHand(CardView view) => hands[HumanSeat].Contains(view);
         public CardView ViewOf(Card card) => views.TryGetValue(card, out CardView view) ? view : null;
 
-        /// <summary>Names the players and hides what only makes sense against the computer.</summary>
+        /// <summary>Names the players, spells out the target and hides what only makes sense against the computer.</summary>
         public void ConfigureOnline(string myName, string opponentName)
         {
             // Names come from other players: never let them be read as rich text.
@@ -43,6 +44,7 @@ namespace Zellige.UI
                 SetNameLabel(panels[seat].TurnRing.transform.parent.Find("Name"), onlineNames[seat]);
                 SetNameLabel(scoreLabels[seat].transform.parent.parent.Find("Name " + seat), onlineNames[seat]);
             }
+            SetTargetLabel(scoreLabels[HumanSeat].transform.parent.parent.Find("Target"));
             newGameButton.gameObject.SetActive(false);
             playAgainButton.gameObject.SetActive(false);
             if (lobbyButton != null)
@@ -53,6 +55,15 @@ namespace Zellige.UI
         }
 
         private static string Plain(string name) => (name ?? "").Replace("<", "").Replace(">", "");
+
+        /// <summary>The scoreboard's target line, in the style of its other captions.</summary>
+        private static void SetTargetLabel(Transform label)
+        {
+            if (label == null) return;
+            var tmp = label.GetComponent<TextMeshProUGUI>();
+            tmp.characterSpacing = 6f;
+            LocalizedText.Attach(tmp, TextKeys.OnlineTarget);
+        }
 
         private static void SetNameLabel(Transform label, string text)
         {

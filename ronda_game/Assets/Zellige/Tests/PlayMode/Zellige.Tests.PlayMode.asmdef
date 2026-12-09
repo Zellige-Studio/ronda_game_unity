@@ -1,7 +1,7 @@
 {
     "name": "Zellige.Tests.PlayMode",
     "rootNamespace": "Zellige.Tests",
-    "references": ["Zellige.Core", "Zellige.AI", "Zellige.Game", "UnityEngine.UI", "Unity.TextMeshPro", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "references": ["Zellige.Core", "Zellige.AI", "Zellige.Game", "Zellige.Online", "Zellige.Online.Protocol", "UnityEngine.UI", "Unity.TextMeshPro", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
     "includePlatforms": [],
     "excludePlatforms": [],
     "overrideReferences": true,

@@ -85,6 +85,9 @@ namespace Zellige.App
         public const string OnlineEndShutdown = "online.end.shutdown";
         public const string OnlineEndProtocol = "online.end.protocol";
         public const string OnlineEndConnectionLost = "online.end.connection_lost";
+
+        // Online 1 vs 1: match screen. The target is the server ruleset's, which it does not send.
+        public const string OnlineTarget = "online.match.target";
     }
 
     /// <summary>English, the initial release language (D8).</summary>
@@ -153,6 +156,8 @@ namespace Zellige.App
             { TextKeys.OnlineEndShutdown, "The server is restarting. Try again shortly." },
             { TextKeys.OnlineEndProtocol, "The server rejected this client. Please update the app." },
             { TextKeys.OnlineEndConnectionLost, "Connection lost." },
+
+            { TextKeys.OnlineTarget, "FIRST TO 41 POINTS" },
 
             { "online.error.auth", "Could not sign in. Please try again." },
             { "online.error.update", "Please update the app to play online." },

@@ -61,7 +61,14 @@ namespace Zellige.Game
             ConfirmDialog leave = screen.LeaveDialog;
             if (leave.IsOpen) leave.Cancel();
             else if (resultShown || session.Phase == SessionPhase.Ended) ReturnToLobby();
-            else leave.Open();
+            else
+            {
+                // The server does not wait for this question, so neither does the screen: undo the
+                // dialog's pause. When it closes it restores this same time scale.
+                float running = Time.timeScale;
+                leave.Open();
+                Time.timeScale = running;
+            }
         }
 
         private void ReturnToLobby()
