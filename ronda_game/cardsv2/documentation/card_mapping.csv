@@ -1,0 +1,42 @@
+original_file,v2_file,suit,rank,name,composition
+card_back.png,back/card_back.png,-,-,Back,shared back
+card_oros_01.png,faces/card_oros_01.png,oros,1,As,single large symbol on octagram medallion
+card_oros_02.png,faces/card_oros_02.png,oros,2,2,2 pips vertical
+card_oros_03.png,faces/card_oros_03.png,oros,3,3,3 pips vertical
+card_oros_04.png,faces/card_oros_04.png,oros,4,4,2x2
+card_oros_05.png,faces/card_oros_05.png,oros,5,5,2x2 + centre
+card_oros_06.png,faces/card_oros_06.png,oros,6,6,2x3
+card_oros_07.png,faces/card_oros_07.png,oros,7,7,2 + 3 + 2
+card_oros_10.png,faces/card_oros_10.png,oros,10,Sota,court: gold sun-rosette emblem + 1 lozenge (suit symbol on octagram medallion)
+card_oros_11.png,faces/card_oros_11.png,oros,11,Caballo,court: horseshoe emblem + 2 lozenges (suit symbol on octagram medallion)
+card_oros_12.png,faces/card_oros_12.png,oros,12,Rey,court: crown emblem + 3 lozenges (suit symbol on octagram medallion)
+card_copas_01.png,faces/card_copas_01.png,copas,1,As,single large symbol on octagram medallion
+card_copas_02.png,faces/card_copas_02.png,copas,2,2,2 pips vertical
+card_copas_03.png,faces/card_copas_03.png,copas,3,3,3 pips vertical
+card_copas_04.png,faces/card_copas_04.png,copas,4,4,2x2
+card_copas_05.png,faces/card_copas_05.png,copas,5,5,2x2 + centre
+card_copas_06.png,faces/card_copas_06.png,copas,6,6,2x3
+card_copas_07.png,faces/card_copas_07.png,copas,7,7,2 + 3 + 2
+card_copas_10.png,faces/card_copas_10.png,copas,10,Sota,court: gold sun-rosette emblem + 1 lozenge (suit symbol on octagram medallion)
+card_copas_11.png,faces/card_copas_11.png,copas,11,Caballo,court: horseshoe emblem + 2 lozenges (suit symbol on octagram medallion)
+card_copas_12.png,faces/card_copas_12.png,copas,12,Rey,court: crown emblem + 3 lozenges (suit symbol on octagram medallion)
+card_espadas_01.png,faces/card_espadas_01.png,espadas,1,As,single large symbol on octagram medallion
+card_espadas_02.png,faces/card_espadas_02.png,espadas,2,2,2 pips vertical
+card_espadas_03.png,faces/card_espadas_03.png,espadas,3,3,3 pips vertical
+card_espadas_04.png,faces/card_espadas_04.png,espadas,4,4,2x2
+card_espadas_05.png,faces/card_espadas_05.png,espadas,5,5,2x2 + centre
+card_espadas_06.png,faces/card_espadas_06.png,espadas,6,6,2x3
+card_espadas_07.png,faces/card_espadas_07.png,espadas,7,7,2 + 3 + 2
+card_espadas_10.png,faces/card_espadas_10.png,espadas,10,Sota,court: gold sun-rosette emblem + 1 lozenge (suit symbol on octagram medallion)
+card_espadas_11.png,faces/card_espadas_11.png,espadas,11,Caballo,court: horseshoe emblem + 2 lozenges (suit symbol on octagram medallion)
+card_espadas_12.png,faces/card_espadas_12.png,espadas,12,Rey,court: crown emblem + 3 lozenges (suit symbol on octagram medallion)
+card_bastos_01.png,faces/card_bastos_01.png,bastos,1,As,single large symbol on octagram medallion
+card_bastos_02.png,faces/card_bastos_02.png,bastos,2,2,2 pips vertical
+card_bastos_03.png,faces/card_bastos_03.png,bastos,3,3,3 pips vertical
+card_bastos_04.png,faces/card_bastos_04.png,bastos,4,4,2x2
+card_bastos_05.png,faces/card_bastos_05.png,bastos,5,5,2x2 + centre
+card_bastos_06.png,faces/card_bastos_06.png,bastos,6,6,2x3
+card_bastos_07.png,faces/card_bastos_07.png,bastos,7,7,2 + 3 + 2
+card_bastos_10.png,faces/card_bastos_10.png,bastos,10,Sota,court: gold sun-rosette emblem + 1 lozenge (suit symbol on octagram medallion)
+card_bastos_11.png,faces/card_bastos_11.png,bastos,11,Caballo,court: horseshoe emblem + 2 lozenges (suit symbol on octagram medallion)
+card_bastos_12.png,faces/card_bastos_12.png,bastos,12,Rey,court: crown emblem + 3 lozenges (suit symbol on octagram medallion)

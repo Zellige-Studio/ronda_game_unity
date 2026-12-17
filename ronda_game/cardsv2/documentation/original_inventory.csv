@@ -1,0 +1,42 @@
+file,suit,rank,meaning,size,mode,has_transparency,fully_transparent_px,semi_transparent_px,md5,vs_unity_Resources_copy
+card_back.png,-,-,Card back (shared),360x540,RGBA,yes,424,392,6e4428ba4bd319c656d8c209651991f4,identical
+card_bastos_01.png,bastos,1,1 (As) of Bastos,360x540,RGBA,yes,424,392,7c8ab39bdbe3b2218178c043da1bd593,identical
+card_bastos_02.png,bastos,2,2 of Bastos,360x540,RGBA,yes,424,392,f0c6ecadc9a6707418496917c170efe8,identical
+card_bastos_03.png,bastos,3,3 of Bastos,360x540,RGBA,yes,424,392,d5a9c00ad3404f69e6541bbe2011fdc2,identical
+card_bastos_04.png,bastos,4,4 of Bastos,360x540,RGBA,yes,424,392,490a32b3f566cf053f3b84db9950fb4e,identical
+card_bastos_05.png,bastos,5,5 of Bastos,360x540,RGBA,yes,424,392,a9e7ba992b3c39195694eb481bee08b1,identical
+card_bastos_06.png,bastos,6,6 of Bastos,360x540,RGBA,yes,424,392,15a009ac3a6eb1347e675ac2a8f6aa43,identical
+card_bastos_07.png,bastos,7,7 of Bastos,360x540,RGBA,yes,424,392,e39f0e32ca734dc6932de3f1f19e390f,identical
+card_bastos_10.png,bastos,10,10 (Sota) of Bastos,360x540,RGBA,yes,424,392,37bc014fda231111c1fa14c01d69b41b,identical
+card_bastos_11.png,bastos,11,11 (Caballo) of Bastos,360x540,RGBA,yes,424,392,074870c26ae6bcb00a17db5437a3c3eb,identical
+card_bastos_12.png,bastos,12,12 (Rey) of Bastos,360x540,RGBA,yes,424,392,871bd8f00635c3d26b0e9d4b38de449a,identical
+card_copas_01.png,copas,1,1 (As) of Copas,360x540,RGBA,yes,424,392,982070501f12169d3ac05055645f6689,identical
+card_copas_02.png,copas,2,2 of Copas,360x540,RGBA,yes,424,392,d4d0327ef320c9e853831b4af6c81f7f,identical
+card_copas_03.png,copas,3,3 of Copas,360x540,RGBA,yes,424,392,158dfd9710602616d7619697eff5f1e7,identical
+card_copas_04.png,copas,4,4 of Copas,360x540,RGBA,yes,424,392,f191fcce77a210d5b304166762c7631e,identical
+card_copas_05.png,copas,5,5 of Copas,360x540,RGBA,yes,424,392,3e9b5469d68e68283cb7ba41786bb57f,identical
+card_copas_06.png,copas,6,6 of Copas,360x540,RGBA,yes,424,392,db1ab9cedb12ee74f7f26dd319a805f1,identical
+card_copas_07.png,copas,7,7 of Copas,360x540,RGBA,yes,424,392,9d90ab569cca2b08c7471463d63b6082,identical
+card_copas_10.png,copas,10,10 (Sota) of Copas,360x540,RGBA,yes,424,392,cbc8ba685d7d82aa038e8c05c52b940b,identical
+card_copas_11.png,copas,11,11 (Caballo) of Copas,360x540,RGBA,yes,424,392,961fed9ece5fbbb3f1b1a3ee4619db84,identical
+card_copas_12.png,copas,12,12 (Rey) of Copas,360x540,RGBA,yes,424,392,6ae75fd7ee88e29d10f7079ff3a74236,identical
+card_espadas_01.png,espadas,1,1 (As) of Espadas,360x540,RGBA,yes,424,392,c71c06bf0c17e621553496fad0d54d66,identical
+card_espadas_02.png,espadas,2,2 of Espadas,360x540,RGBA,yes,424,392,0b6d7ad7495aefbf425e615c4f9c7591,identical
+card_espadas_03.png,espadas,3,3 of Espadas,360x540,RGBA,yes,424,392,3391cb75a44a3a9ea82a565421ff4dcf,identical
+card_espadas_04.png,espadas,4,4 of Espadas,360x540,RGBA,yes,424,392,eaf63dcbb0f74ab2ed3fab05c1c0c150,identical
+card_espadas_05.png,espadas,5,5 of Espadas,360x540,RGBA,yes,424,392,530dab767976caf71b97bdcfa2006cea,identical
+card_espadas_06.png,espadas,6,6 of Espadas,360x540,RGBA,yes,424,392,f2b995006f27ebcbdf6b612c0ba86d67,identical
+card_espadas_07.png,espadas,7,7 of Espadas,360x540,RGBA,yes,424,392,724a052be0555614a013c278979f65c1,identical
+card_espadas_10.png,espadas,10,10 (Sota) of Espadas,360x540,RGBA,yes,424,392,fbaeff1532012b47ea069ef5204d3c64,identical
+card_espadas_11.png,espadas,11,11 (Caballo) of Espadas,360x540,RGBA,yes,424,392,50a1ce1c3dd1c2a01ed06f82059e54a1,identical
+card_espadas_12.png,espadas,12,12 (Rey) of Espadas,360x540,RGBA,yes,424,392,be2a1c1b0fe8f15e0680a365a3509e3a,identical
+card_oros_01.png,oros,1,1 (As) of Oros,360x540,RGBA,yes,424,392,4886827001d984e941a9f41cfbb0d583,identical
+card_oros_02.png,oros,2,2 of Oros,360x540,RGBA,yes,424,392,54f2b19a1e4c974c17380032a74926e1,identical
+card_oros_03.png,oros,3,3 of Oros,360x540,RGBA,yes,424,392,8f6617409e2068c72decfdb386b5ca60,identical
+card_oros_04.png,oros,4,4 of Oros,360x540,RGBA,yes,424,392,d3ec34a44a9c4ffda2f2289caf8a626e,identical
+card_oros_05.png,oros,5,5 of Oros,360x540,RGBA,yes,424,392,dd19cd509e61b2f719fbf2bc3f6b5755,identical
+card_oros_06.png,oros,6,6 of Oros,360x540,RGBA,yes,424,392,1223e0f9c95c6ae0392523538784ffb5,identical
+card_oros_07.png,oros,7,7 of Oros,360x540,RGBA,yes,424,392,fa23ee8e3d3089e2ea7f8a6c702b63ef,identical
+card_oros_10.png,oros,10,10 (Sota) of Oros,360x540,RGBA,yes,424,392,57b7ff215dbdcf3f8c8ab73fbdbacb99,identical
+card_oros_11.png,oros,11,11 (Caballo) of Oros,360x540,RGBA,yes,424,392,ad6e211b88f8386c606d3cb4c8a4fe17,identical
+card_oros_12.png,oros,12,12 (Rey) of Oros,360x540,RGBA,yes,424,392,0b745e656cc42760c26e9d548b29f1ce,identical

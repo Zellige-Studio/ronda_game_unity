@@ -24,3 +24,4 @@ tools/u2-spike-bot/node_modules/
 tools/u2-spike-bot/.state/
 
 ronda_game/ios_release/
+ronda_game/.plastic/

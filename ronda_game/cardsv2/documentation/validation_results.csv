@@ -1,0 +1,42 @@
+file,suit,rank,size,mode,corner_transparent,body_opaque,corner_px_diff_vs_original,index_suit_detected,index_symmetry_iou,detected,max_pip_offset_vs_original_px,club_angles,svg_size,md5,result
+card_back.png,-,-,360x540,RGBA,True,True,88,,,back,,,360pxx540px,08fd7040fa1e5a91fe2327c35c0e6dff,PASS
+card_bastos_01.png,bastos,1,360x540,RGBA,True,True,93,bastos,0.99,1 symbols,,31.9,360pxx540px,4107c1fd621638b5a23a585ae1424356,PASS
+card_bastos_02.png,bastos,2,360x540,RGBA,True,True,93,bastos,0.985,2 symbols,3.7,32.0 32.0,360pxx540px,d8cbe3169411732875afbc4ba89f1ae9,PASS
+card_bastos_03.png,bastos,3,360x540,RGBA,True,True,93,bastos,0.988,3 symbols,3.2,32.0 32.0 32.0,360pxx540px,28fee067d98cfd0ddc582d73a38c842e,PASS
+card_bastos_04.png,bastos,4,360x540,RGBA,True,True,93,bastos,0.991,4 symbols,3.3,32.1 32.1 32.0 32.1,360pxx540px,7e4709c2a752ccf06520d3df58bfe16f,PASS
+card_bastos_05.png,bastos,5,360x540,RGBA,True,True,93,bastos,0.987,5 symbols,3.0,31.9 32.0 32.0 32.0 32.0,360pxx540px,4de26803745e4ae975cffaf0c76ffe85,PASS
+card_bastos_06.png,bastos,6,360x540,RGBA,True,True,93,bastos,0.99,6 symbols,2.8,32.0 32.0 32.0 32.0 32.0 32.0,360pxx540px,c414e954155fab37b47f7c395eb23206,PASS
+card_bastos_07.png,bastos,7,360x540,RGBA,True,True,93,bastos,0.993,7 symbols,2.6,31.9 31.9 31.9 31.9 31.9 31.9 31.9,360pxx540px,fcbdc08387e048a3b5937155c88269f4,PASS
+card_bastos_10.png,bastos,10,360x540,RGBA,True,True,93,bastos,0.987,"1 central symbol, 1 lozenges, rosette",,32.0,360pxx540px,d1b6edbcd761142d3d7860081c5c524c,PASS
+card_bastos_11.png,bastos,11,360x540,RGBA,True,True,93,bastos,0.971,"1 central symbol, 2 lozenges, horseshoe",,32.0,360pxx540px,9b10363c8cee4ecc9ac291f007ddbc52,PASS
+card_bastos_12.png,bastos,12,360x540,RGBA,True,True,93,bastos,0.986,"1 central symbol, 3 lozenges, crown",,32.0,360pxx540px,eaaecc209d1e7c9ecbc8a2810b50c931,PASS
+card_copas_01.png,copas,1,360x540,RGBA,True,True,93,copas,0.99,1 symbols,,,360pxx540px,ccefc46c4ecaccb9bf503c735848dc34,PASS
+card_copas_02.png,copas,2,360x540,RGBA,True,True,93,copas,0.991,2 symbols,1.1,,360pxx540px,7042156032ca2e389a792aed257d4b26,PASS
+card_copas_03.png,copas,3,360x540,RGBA,True,True,93,copas,0.989,3 symbols,1.2,,360pxx540px,e0da7b585a730f63c02ce4dc1cc91668,PASS
+card_copas_04.png,copas,4,360x540,RGBA,True,True,93,copas,0.988,4 symbols,1.1,,360pxx540px,511f32ee7eae69d1a60441310bc92830,PASS
+card_copas_05.png,copas,5,360x540,RGBA,True,True,93,copas,0.986,5 symbols,1.4,,360pxx540px,2d91c4384e6df451febcb74ef6114981,PASS
+card_copas_06.png,copas,6,360x540,RGBA,True,True,93,copas,0.991,6 symbols,1.8,,360pxx540px,21c9230ca9fd3a963bae0386181220e7,PASS
+card_copas_07.png,copas,7,360x540,RGBA,True,True,93,copas,0.985,7 symbols,0.7,,360pxx540px,0cf76512ded504ce97810a7601a84129,PASS
+card_copas_10.png,copas,10,360x540,RGBA,True,True,93,copas,0.99,"1 central symbol, 1 lozenges, rosette",,,360pxx540px,a8c236f9e3345a0caaf267d17ee6c024,PASS
+card_copas_11.png,copas,11,360x540,RGBA,True,True,93,copas,0.991,"1 central symbol, 2 lozenges, horseshoe",,,360pxx540px,c44e01674751a00c3a2ff1ddb7f5b4dd,PASS
+card_copas_12.png,copas,12,360x540,RGBA,True,True,93,copas,0.988,"1 central symbol, 3 lozenges, crown",,,360pxx540px,d8ca7bc9aab66d3d4fe39baf6d40e1a4,PASS
+card_espadas_01.png,espadas,1,360x540,RGBA,True,True,93,espadas,0.982,1 symbols,,,360pxx540px,0474a075137e7c1fd16d3ae24e1a64f5,PASS
+card_espadas_02.png,espadas,2,360x540,RGBA,True,True,93,espadas,0.98,2 symbols,1.6,,360pxx540px,e7532faa23c57e780ca0c27b6244c5fe,PASS
+card_espadas_03.png,espadas,3,360x540,RGBA,True,True,93,espadas,0.983,3 symbols,1.7,,360pxx540px,785e1d40c632626b887baddd0fd1944f,PASS
+card_espadas_04.png,espadas,4,360x540,RGBA,True,True,93,espadas,0.984,4 symbols,2.1,,360pxx540px,40e676476f8c0df4ce151981219cbd18,PASS
+card_espadas_05.png,espadas,5,360x540,RGBA,True,True,93,espadas,0.976,5 symbols,1.7,,360pxx540px,5ecd26eaa6afe52462f7912a320cf9a6,PASS
+card_espadas_06.png,espadas,6,360x540,RGBA,True,True,93,espadas,0.982,6 symbols,1.8,,360pxx540px,3c3d88bd160a4c721a6078beef5552b5,PASS
+card_espadas_07.png,espadas,7,360x540,RGBA,True,True,93,espadas,0.979,7 symbols,1.8,,360pxx540px,360cfce2532f030fcab74f091ec3abc6,PASS
+card_espadas_10.png,espadas,10,360x540,RGBA,True,True,93,espadas,0.984,"1 central symbol, 1 lozenges, rosette",,,360pxx540px,6e573ea11c90dbaee6bb5414104f22e8,PASS
+card_espadas_11.png,espadas,11,360x540,RGBA,True,True,93,espadas,0.981,"1 central symbol, 2 lozenges, horseshoe",,,360pxx540px,b77f1803214e719ec026645dd34eb0a1,PASS
+card_espadas_12.png,espadas,12,360x540,RGBA,True,True,93,espadas,0.979,"1 central symbol, 3 lozenges, crown",,,360pxx540px,431da18f8e9bdced43b05155f426c364,PASS
+card_oros_01.png,oros,1,360x540,RGBA,True,True,93,oros,0.986,1 symbols,,,360pxx540px,1358220296c9549550af1a5cecd673f5,PASS
+card_oros_02.png,oros,2,360x540,RGBA,True,True,93,oros,0.988,2 symbols,0.0,,360pxx540px,072de6f42783bb9c6ea51543e0c67ce3,PASS
+card_oros_03.png,oros,3,360x540,RGBA,True,True,93,oros,0.984,3 symbols,0.2,,360pxx540px,4950bdbc0ff11731207c634890b379dd,PASS
+card_oros_04.png,oros,4,360x540,RGBA,True,True,93,oros,0.99,4 symbols,0.2,,360pxx540px,47448f437be5acf45cd0c0f3374c46bd,PASS
+card_oros_05.png,oros,5,360x540,RGBA,True,True,93,oros,0.981,5 symbols,0.2,,360pxx540px,dcaecfed00748227873df08974fffbe2,PASS
+card_oros_06.png,oros,6,360x540,RGBA,True,True,93,oros,0.988,6 symbols,0.4,,360pxx540px,04c6add7efd15c64024e4b0a98d1145b,PASS
+card_oros_07.png,oros,7,360x540,RGBA,True,True,93,oros,0.984,7 symbols,0.4,,360pxx540px,60dc24b0f636dc57e377292254f5389b,PASS
+card_oros_10.png,oros,10,360x540,RGBA,True,True,93,oros,0.986,"1 central symbol, 1 lozenges, rosette",,,360pxx540px,97bd4afb6bdc195e9e801b99af06e8d7,PASS
+card_oros_11.png,oros,11,360x540,RGBA,True,True,93,oros,0.984,"1 central symbol, 2 lozenges, horseshoe",,,360pxx540px,12f82b8ed94820b3a1ec2202213d3a99,PASS
+card_oros_12.png,oros,12,360x540,RGBA,True,True,93,oros,0.988,"1 central symbol, 3 lozenges, crown",,,360pxx540px,47efc04873e09a95e365e465e08c3db4,PASS
